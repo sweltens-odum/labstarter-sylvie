@@ -17,7 +17,7 @@
   // 2. Zet hier dezelfde naam als hierboven. Cloudflare maakt het
   //    DNS-record vanzelf aan bij de eerste deploy.
   "routes": [
-    { "pattern": "mijn-project.lab.odum.cloud", "custom_domain": true }
+    { "pattern": "labstarter-sylvie.lab.odum.cloud", "custom_domain": true }
   ],
 
   "observability": { "enabled": true }
